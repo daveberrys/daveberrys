@@ -44,7 +44,7 @@
     </tr>
     <tr>
       <!--START OF GITHUB TOTALCOMMITS-->
-        <td>1974</td>
+        <td>1976</td>
       <!--END OF GITHUB TOTALCOMMITS-->
       <!--START OF GITHUB PRS-->
         <td>25</td>
@@ -74,12 +74,12 @@
     </tr>
     <tr>
       <!--START OF WAKATIME TIME-->
-        <td>185 hrs 15 mins</td>
-        <td>164 hrs 2 mins</td>
-        <td>64 hrs 32 mins</td>
-        <td>46 hrs 31 mins</td>
-        <td>39 hrs 53 mins</td>
-        <td>28 hrs 30 mins</td>
+        <td>186 hrs</td>
+        <td>164 hrs 46 mins</td>
+        <td>64 hrs 46 mins</td>
+        <td>48 hrs</td>
+        <td>40 hrs 7 mins</td>
+        <td>28 hrs 37 mins</td>
       <!--END OF WAKATIME TIME-->
     </tr>
   </table>
