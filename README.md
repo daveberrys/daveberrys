@@ -44,10 +44,10 @@
     </tr>
     <tr>
       <!--START OF GITHUB TOTALCOMMITS-->
-        <td>1976</td>
+        <td>1977</td>
       <!--END OF GITHUB TOTALCOMMITS-->
       <!--START OF GITHUB PRS-->
-        <td>25</td>
+        <td>26</td>
       <!--END OF GITHUB PRS-->
       <!--START OF GITHUB ISSUES-->
         <td>14</td>
