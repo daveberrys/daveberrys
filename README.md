@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./images/index.svg">
+<img src="./images/index.svg">
 <a href="https://blueson.tech"><img src="http://blueson.tech/assets/images/badge.gif" width="192"></a>
 </div>
 
