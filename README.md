@@ -1,7 +1,9 @@
-<div align="center" href="https://blueson.tech">
-  <img src="./images/index.svg">
-  <img src="https://blueson.tech/assets/images/badge.gif" width="256">
-</div>
+<a href="https://blueson.tech">
+  <div align="center">
+    <img src="./images/index.svg">
+    <img src="https://blueson.tech/assets/images/badge.gif" width="256">
+  </div>
+</a>
 
 <h2>• Active Projects</h2>
 <ul>
