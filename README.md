@@ -26,7 +26,7 @@
     </tr>
     <tr>
       <!--START OF GITHUB TOTALCOMMITS-->
-        <td>2000</td>
+        <td>2018</td>
       <!--END OF GITHUB TOTALCOMMITS-->
       <!--START OF GITHUB PRS-->
         <td>28</td>
@@ -35,7 +35,7 @@
         <td>15</td>
       <!--END OF GITHUB ISSUES-->
       <!--START OF GITHUB REPOSSTARS-->
-        <td>18</td>
+        <td>19</td>
       <!--END OF GITHUB REPOSSTARS-->
     </tr>
   </table>
@@ -56,12 +56,12 @@
     </tr>
     <tr>
       <!--START OF WAKATIME TIME-->
-        <td>187 hrs</td>
-        <td>165 hrs 7 mins</td>
+        <td>187 hrs 7 mins</td>
+        <td>165 hrs 26 mins</td>
         <td>65 hrs 6 mins</td>
-        <td>48 hrs 49 mins</td>
+        <td>50 hrs 1 min</td>
         <td>40 hrs 7 mins</td>
-        <td>30 hrs 10 mins</td>
+        <td>30 hrs 11 mins</td>
       <!--END OF WAKATIME TIME-->
     </tr>
   </table>
