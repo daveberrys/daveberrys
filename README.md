@@ -6,12 +6,14 @@
 <h2>• Active Projects</h2>
 <ul>
   <!--START OF PROJECTS NAMES-->
+    <li> <img src="https://github.com/Team-SolarEngine/solar-lanucher/raw/main/.github/readme/icon.png" alt="[ 🌟 ] Solar Launcher" width="24" height="24"> <a href="https://github.com/Team-SolarEngine/solar-lanucher">[ 🌟 ] Solar Launcher</a>: <span>Launching fnf instances from deep insde your folders, now fixed!</span> </li>
+    <li> <img src="https://github.com/Team-SolarEngine/solarlandroid/raw/main/src-tauri/icons/icon.png" alt="[ 🌟 ] SolarLanDroid" width="24" height="24"> <a href="https://github.com/Team-SolarEngine/solarlandroid">[ 🌟 ] SolarLanDroid</a>: <span>Finally, an FNF launcher for Android!</span> </li>
+    <li> <img src="https://github.com/daveberrys/guh/raw/main/.github/readme/Guh.svg" alt="[ 🌟 ] Guh" width="24" height="24"> <a href="https://github.com/daveberrys/guh">[ 🌟 ] Guh</a>: <span>Too cool to use GitHub Desktop but stupid to not know how to use Git CLI? This is for you.</span> </li>
     <li> <img src="https://github.com/daveberrys/HostRN/raw/main/frontend/public/favicon.ico" alt="HostRN" width="24" height="24"> <a href="https://github.com/daveberrys/HostRN">HostRN</a>: <span>A simple and fast way to host your services without docker.</span> </li>
-    <li> <img src="https://github.com/daveberrys/guh/raw/main/.github/readme/Guh.svg" alt="Guh" width="24" height="24"> <a href="https://github.com/daveberrys/guh">Guh</a>: <span>Too cool to use GitHub Desktop but stupid to not know how to use Git CLI? This is for you.</span> </li>
     <li> <img src="https://github.com/daveberrys/Tarch/raw/main/other/TARCH%20LOGO.png" alt="Tarch" width="24" height="24"> <a href="https://github.com/daveberrys/Tarch">Tarch</a>: <span>Pre-configured Arch Linux distro, with a focus of work, gaming, and productivity.</span> </li>
-    <li> <img src="/images/where.png" alt="dv's interactive cli rs" width="24" height="24"> <a href="https://codeberg.org/dvs/dvs-interactive-cli-rs">dv's interactive cli rs</a>: <span>A simple interactive CLI tool made in Rust.</span> </li>
-    <li> <img src="/images/where.png" alt="Make Me Your Dot Files" width="24" height="24"> <a href="https://codeberg.org/dvs/MakeMeYourDotFiles">Make Me Your Dot Files</a>: <span>Create and share your dotfiles without needing the other person to download a extra package.</span> </li>
-    <li> <img src="/images/where.png" alt="Whispy" width="24" height="24"> <a href="https://codeberg.org/dvs/Whispy">Whispy</a>: <span>Tired of typing? This is the new way.</span> </li>
+    <li> <img src="/images/where.png" alt="dv's interactive cli rs" width="24" height="24"> <a href="https://git.blueson.tech/daveberry/dvs-interactive-cli-rs">dv's interactive cli rs</a>: <span>A simple interactive CLI tool made in Rust.</span> </li>
+    <li> <img src="/images/where.png" alt="Make Me Your Dot Files" width="24" height="24"> <a href="https://git.blueson.tech/daveberry/MakeMeYourDotFiles">Make Me Your Dot Files</a>: <span>Create and share your dotfiles without needing the other person to download a extra package.</span> </li>
+    <li> <img src="/images/where.png" alt="Whispy" width="24" height="24"> <a href="https://git.blueson.tech/daveberry/Whispy">Whispy</a>: <span>Tired of typing? This is the new way.</span> </li>
   <!--END OF PROJECTS NAMES-->
 </ul>
 
