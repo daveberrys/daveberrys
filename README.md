@@ -26,16 +26,16 @@
     </tr>
     <tr>
       <!--START OF GITHUB TOTALCOMMITS-->
-        <td>1956</td>
+        <td>1967</td>
       <!--END OF GITHUB TOTALCOMMITS-->
       <!--START OF GITHUB PRS-->
-        <td>30</td>
+        <td>31</td>
       <!--END OF GITHUB PRS-->
       <!--START OF GITHUB ISSUES-->
         <td>17</td>
       <!--END OF GITHUB ISSUES-->
       <!--START OF GITHUB REPOSSTARS-->
-        <td>21</td>
+        <td>20</td>
       <!--END OF GITHUB REPOSSTARS-->
     </tr>
   </table>
