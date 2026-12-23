@@ -1,15 +1,27 @@
 [
   {
+    "name": "[ 🌟 ] Solar Launcher",
+    "url": "https://github.com/Team-SolarEngine/solar-lanucher",
+    "imageURL": "https://github.com/Team-SolarEngine/solar-lanucher/raw/main/.github/readme/icon.png",
+    "description": "Launching fnf instances from deep insde your folders, now fixed!"
+  },
+  {
+    "name": "[ 🌟 ] SolarLanDroid",
+    "url": "https://github.com/Team-SolarEngine/solarlandroid",
+    "imageURL": "https://github.com/Team-SolarEngine/solarlandroid/raw/main/src-tauri/icons/icon.png",
+    "description": "Finally, an FNF launcher for Android!"
+  },
+  {
+    "name": "[ 🌟 ] Guh",
+    "url": "https://github.com/daveberrys/guh",
+    "imageURL": "https://github.com/daveberrys/guh/raw/main/.github/readme/Guh.svg",
+    "description": "Too cool to use GitHub Desktop but stupid to not know how to use Git CLI? This is for you."
+  },
+  {
     "name": "HostRN",
     "url": "https://github.com/daveberrys/HostRN",
     "imageURL": "https://github.com/daveberrys/HostRN/raw/main/frontend/public/favicon.ico",
     "description": "A simple and fast way to host your services without docker."
-  },
-  {
-    "name": "Guh",
-    "url": "https://github.com/daveberrys/guh",
-    "imageURL": "https://github.com/daveberrys/guh/raw/main/.github/readme/Guh.svg",
-    "description": "Too cool to use GitHub Desktop but stupid to not know how to use Git CLI? This is for you."
   },
   {
     "name": "Tarch",
@@ -19,19 +31,19 @@
   },
   {
     "name": "dv's interactive cli rs",
-    "url": "https://codeberg.org/dvs/dvs-interactive-cli-rs",
+    "url": "https://git.blueson.tech/daveberry/dvs-interactive-cli-rs",
     "imageURL": "/images/where.png",
     "description": "A simple interactive CLI tool made in Rust."
   },
   {
     "name": "Make Me Your Dot Files",
-    "url": "https://codeberg.org/dvs/MakeMeYourDotFiles",
+    "url": "https://git.blueson.tech/daveberry/MakeMeYourDotFiles",
     "imageURL": "/images/where.png",
     "description": "Create and share your dotfiles without needing the other person to download a extra package."
   },
   {
     "name": "Whispy",
-    "url": "https://codeberg.org/dvs/Whispy",
+    "url": "https://git.blueson.tech/daveberry/Whispy",
     "imageURL": "/images/where.png",
     "description": "Tired of typing? This is the new way."
   }
