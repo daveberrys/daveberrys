@@ -58,12 +58,12 @@
     </tr>
     <tr>
       <!--START OF WAKATIME TIME-->
-        <td>198 hrs 5 mins</td>
-        <td>166 hrs 41 mins</td>
-        <td>68 hrs 47 mins</td>
+        <td>198 hrs 27 mins</td>
+        <td>166 hrs 43 mins</td>
+        <td>69 hrs 45 mins</td>
         <td>52 hrs 20 mins</td>
         <td>40 hrs 7 mins</td>
-        <td>30 hrs 41 mins</td>
+        <td>30 hrs 42 mins</td>
       <!--END OF WAKATIME TIME-->
     </tr>
   </table>
